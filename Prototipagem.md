@@ -11,21 +11,26 @@ O ensino muitas vezes é limitado tanto pela sua própria complexidade tanto pel
 O usuário realiza o login, acessa a matéria de preferência, consulta material/lê comunicados/entrega avaliações.
 
 # Entidades
-Aluno
+-Aluno
 
-Matéria 
-Avaliação
+-Matéria 
+
+-Avaliação
 
 # Casos de uso
 Existem no total 16 casos de uso. 
 Criar Conta(C), Editar Conta(RU), Deletar Conta(D), Acessar matéria(R), Criar Matéria(C), Criar categoria da matéria(RU), Deletar Matéria(D), Criar Avaliação(C), Editar Avaliação(RU), Fazer avaliação(RU), Cancelar Tentativa(RU), Deletar Avaliação(D).
 
 # Telas a projetar
--Tela inicial;
--Tela de login/cadastro;
--Tela de matérias;
--Tela de "sala de aula";
--Tela de avaliação;
+-Tela inicial
+
+-Tela de login/cadastro
+
+-Tela de matérias
+
+-Tela de "sala de aula"
+
+-Tela de avaliação
 
 # Matriz CRUD
 | Caso de Uso |   Aluno   |  Matéria | Avaliação |
@@ -77,5 +82,7 @@ Criar Conta(C), Editar Conta(RU), Deletar Conta(D), Acessar matéria(R), Criar M
 
 # Responsável por cada entidade
 Pedro Henrique Jaoulack de Carvalho - Responsável pela entidade matéria.
+
 Emmanuel Dickson Teye - Responsável pela entidade aluno. 
+
 Davi Gabriel Leal louback - Responsável pela entidade avaliação 
