@@ -1,1 +1,1 @@
-Welcome to the ti-2023-1-grupo1 wiki!
+Bem vindos a WIKI do grupo 1, grupo responsável pelo desenvolvimento do Academic Helper. 
