@@ -11,9 +11,12 @@ O ensino muitas vezes é limitado tanto pela sua própria complexidade tanto pel
 O usuário realiza o login, acessa a matéria de preferência, consulta material/lê comunicados/entrega avaliações.
 
 # Entidades
--Aluno\n
--Matéria 
--Avaliação
+Aluno
+
+
+
+Matéria 
+Avaliação
 
 # Casos de uso
 Existem no total 16 casos de uso. 
