@@ -13,8 +13,6 @@ O usuário realiza o login, acessa a matéria de preferência, consulta material
 # Entidades
 Aluno
 
-
-
 Matéria 
 Avaliação
 
