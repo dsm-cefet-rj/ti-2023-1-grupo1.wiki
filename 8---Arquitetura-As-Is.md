@@ -1,1 +1,3 @@
-Rascunho
+### Documentação As Is:
+
+## Estilo de Arquitetura
